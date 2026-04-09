@@ -1,0 +1,21 @@
+﻿using TradingCards.Domain.Abstractions;
+using TradingCards.Domain.Entities.Cards;
+
+namespace TradingCards.Domain.Entities.CardSets
+{
+    public class CardSet : Entity 
+    {
+
+        public string Name { get; private set; }
+        public DateTime ReleaseDate { get; private set; }
+        public IReadOnlyList<Card> Cards { get; private set; }
+
+        public CardSet(Guid id, string name, DateTime releaseDate, List<Card> cards) : base(id)
+        {
+            Name = name;
+            ReleaseDate = releaseDate;
+            Cards = cards;
+        }
+        private CardSet() { }
+    }
+}
