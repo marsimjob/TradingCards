@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace TradingCards.Application.Cards.Commands
 {
-    internal class DeleteCardCommand : IRequest<Unit>
+    public class DeleteCardCommand : IRequest<Unit>
     {
         public Guid Id { get; init; }
         public DeleteCardCommand(Guid id)

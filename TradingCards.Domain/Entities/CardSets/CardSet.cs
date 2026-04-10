@@ -16,6 +16,12 @@ namespace TradingCards.Domain.Entities.CardSets
             ReleaseDate = releaseDate;
             Cards = cards;
         }
-        private CardSet() { }
+        private CardSet() { } // For EF Core, so it can materialize the entity from the database
+
+        public void Update(string name, DateTime releaseDate)
+        {
+            Name = name;
+            ReleaseDate = releaseDate;
+        }
     }
 }

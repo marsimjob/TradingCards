@@ -8,6 +8,7 @@ namespace TradingCards.Domain.ValueObjects
 {
     public record Money
     {
+        // A value object representing money, consisting of an amount and a currency.
         public decimal Amount { get; init; }
         public string Currency { get; init; }   
 
@@ -20,6 +21,6 @@ namespace TradingCards.Domain.ValueObjects
                Currency = currency;
         }
 
-        private Money() { } // EF Core requires a parameterless constructor for materialization (private precents it from being used outside of EF Core)
+        private Money() { } // EF Core requires a parameterless constructor for materialization (private prevents it from being used outside of EF Core)
     }
 }

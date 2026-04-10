@@ -9,8 +9,6 @@
   <ItemGroup>
     <Folder Include="BoosterPacks\Commands\" />
     <Folder Include="BoosterPacks\Queries\" />
-    <Folder Include="CardSets\Commands\" />
-    <Folder Include="CardSets\Queries\" />
   </ItemGroup>
 
   <ItemGroup>
