@@ -1,13 +1,13 @@
-﻿using FluentValidation;
+using FluentValidation;
+using TradingCards.Application.Abstractions.Validators;
 using TradingCards.Application.Cards.Commands;
 
 namespace TradingCards.Application.Cards.Validators
 {
-    public class CreateCardCommandValidator : AbstractValidator<CreateCardCommand>
+    public class CreateCardCommandValidator : NameValidator<CreateCardCommand>
     {
         public CreateCardCommandValidator()
         {
-            RuleFor(x => x.Name).NotEmpty().WithMessage("Name is required.");
             RuleFor(x => x.Type).NotEmpty().WithMessage("Type is required.");
             RuleFor(x => x.Category).IsInEnum().WithMessage("Category is required.");
             RuleFor(x => x.Rarity).IsInEnum().WithMessage("Rarity is required.");

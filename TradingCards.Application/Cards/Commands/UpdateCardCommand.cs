@@ -1,14 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using MediatR;
+﻿using MediatR;
+using TradingCards.Application.Abstractions.Interfaces;
 using TradingCards.Domain.Enums;
 
 namespace TradingCards.Application.Cards.Commands;
 
-public class UpdateCardCommand : IRequest<Guid>
+public class UpdateCardCommand : IRequest<Guid>, IHasId, IHasName
 {
     public Guid Id { get; init; }
     public string Name { get; init; }

@@ -1,13 +1,9 @@
 ﻿using MediatR;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using TradingCards.Application.Abstractions.Interfaces;
 
 namespace TradingCards.Application.CardSets.Commands
 {
-    public class UpdateCardSetCommand : IRequest<Guid>
+    public class UpdateCardSetCommand : IRequest<Guid>, IHasId, IHasName
     {
         public Guid Id { get; set; }
         public string Name { get; set; }

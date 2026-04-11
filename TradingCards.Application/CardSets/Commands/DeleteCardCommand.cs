@@ -1,13 +1,9 @@
 ﻿using MediatR;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using TradingCards.Application.Abstractions.Interfaces;
 
 namespace TradingCards.Application.CardSets.Commands
 {
-    public class DeleteCardSetCommand : IRequest<Unit>
+    public class DeleteCardSetCommand : IRequest<Unit>, IHasId
     {
             public Guid Id { get; init; }
             public DeleteCardSetCommand(Guid id)

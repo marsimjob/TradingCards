@@ -4,11 +4,12 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using TradingCards.Application.Abstractions.Interfaces;
 using TradingCards.Domain.Enums;
 
 namespace TradingCards.Application.Cards.Commands
 {
-    public class CreateCardCommand : IRequest<Guid>
+    public class CreateCardCommand : IRequest<Guid>, IHasName
     {
         public string Name { get; init; }
         public CardType Type { get; init; }

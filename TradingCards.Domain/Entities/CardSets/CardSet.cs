@@ -1,9 +1,10 @@
 ﻿using TradingCards.Domain.Abstractions;
 using TradingCards.Domain.Entities.Cards;
+using TradingCards.Domain.Events;
 
 namespace TradingCards.Domain.Entities.CardSets
 {
-    public class CardSet : Entity 
+    public class CardSet :  AggregateRoot
     {
 
         public string Name { get; private set; }
@@ -22,6 +23,8 @@ namespace TradingCards.Domain.Entities.CardSets
         {
             Name = name;
             ReleaseDate = releaseDate;
+
+            RaiseDomainEvent(new CardSetUpdatedEvent(Id));
         }
     }
 }

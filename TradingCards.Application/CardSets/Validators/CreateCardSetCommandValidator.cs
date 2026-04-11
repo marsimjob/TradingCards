@@ -1,12 +1,13 @@
-﻿using FluentValidation;
+using FluentValidation;
+using TradingCards.Application.Abstractions.Validators;
 using TradingCards.Application.CardSets.Commands;
 
 namespace TradingCards.Application.CardSets.Validators
 {
-    public class CreateCardSetCommandValidator : AbstractValidator<CreateCardSetCommand>
+    public class CreateCardSetCommandValidator : NameValidator<CreateCardSetCommand>
     {
-        public CreateCardSetCommandValidator() {
-            RuleFor(x => x.Name).NotEmpty().WithMessage("Card Set needs a name");
+        public CreateCardSetCommandValidator()
+        {
             RuleFor(x => x.ReleaseDate).NotEmpty().WithMessage("Has to have release date");
         }
     }

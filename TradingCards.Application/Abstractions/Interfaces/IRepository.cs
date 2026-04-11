@@ -1,6 +1,6 @@
 ﻿using TradingCards.Domain.Abstractions;
 
-namespace TradingCards.Application.Abstractions;
+namespace TradingCards.Application.Abstractions.Interfaces;
 
 public interface IRepository<T> 
     where T : Entity

@@ -4,7 +4,7 @@ using TradingCards.Application.Abstractions;
 namespace TradingCards.Application.CardSets.Commands
 {
 
-    class DeleteCardCommandHandler : IRequestHandler<DeleteCardSetCommand, Unit>
+    public class DeleteCardCommandHandler : IRequestHandler<DeleteCardSetCommand, Unit>
     {
         private readonly ICardSetRepository _cardSetRepository;
 

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13 d17.14
+VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
@@ -40,6 +40,9 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
+		{CF59E5D3-30C1-4A49-A47D-23083224F5C2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{51E3027E-5840-4EB5-8DEB-F2C1411A47E6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{4E0EBBD4-32D8-4409-AC80-97284724BEDE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{D63E3EAC-2FD8-46E3-953F-15F0E07A5FB8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution

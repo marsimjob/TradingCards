@@ -25,7 +25,11 @@ namespace TradingCards.Domain.Entities.BoosterPacks
         }
 
         private BoosterPack() { }
-
+        public void Update(string name, Money price)
+        {
+            Name = name;
+            Price = price;
+        }
         public void Open()
         {
             if (IsOpened)

@@ -1,4 +1,4 @@
-﻿using TradingCards.Application.Abstractions;
+﻿using TradingCards.Application.Abstractions.Interfaces;
 using TradingCards.Domain.Entities.Cards;
 using TradingCards.Domain.Enums;
 

@@ -1,4 +1,5 @@
-﻿using TradingCards.Domain.Entities.CardSets;
+﻿using TradingCards.Application.Abstractions.Interfaces;
+using TradingCards.Domain.Entities.CardSets;
 
 namespace TradingCards.Application.Abstractions;
 

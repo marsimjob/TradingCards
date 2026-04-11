@@ -1,5 +1,6 @@
 ﻿using TradingCards.Domain.Abstractions;
 using TradingCards.Domain.Enums;
+using TradingCards.Domain.Events;
 using TradingCards.Domain.ValueObjects;
 
 namespace TradingCards.Domain.Entities.Cards;
@@ -44,6 +45,9 @@ public class Card : AggregateRoot
         Rarity = rarity;
         Description = description;
         Price = price;
+
+        RaiseDomainEvent(new CardUpdatedEvent(Id));
+
     }
 
     private Card() { } // EF Core
